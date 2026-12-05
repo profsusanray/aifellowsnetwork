@@ -13,13 +13,6 @@ window.TOPICS = [
 
 window.RESOURCES = [
   {
-    title: "The Norton Guide to AI-Aware Teaching",
-    url: "https://seagull.wwnorton.com/aiaware/guide",
-    topic: "Teaching and assessment",
-    source: "Annette Vee, Marc Watkins and Derek Bruff",
-    description: "A guide to planning and teaching an AI-aware course. It covers instructors who embrace AI, set firm limits, or land somewhere in between."
-  },
-  {
     title: "MLA-CCCC Joint Task Force on Writing and AI: working papers",
     url: "https://mlaai.hcommons.org/working-papers/",
     topic: "Teaching and assessment",
@@ -88,13 +81,6 @@ window.RESOURCES = [
     topic: "Research and data",
     source: "EDUCAUSE, 2026",
     description: "A survey of 1,960 higher education professionals in fall 2025 on AI strategies, policies, risks and how staff and faculty use AI at work."
-  },
-  {
-    title: "The Impact of AI on Learning Assessment",
-    url: "https://www.educause.edu/content/2026/the-impact-of-ai-on-learning-assessment",
-    topic: "Research and data",
-    source: "EDUCAUSE, 2026",
-    description: "A March 2026 survey of 438 faculty and staff who design or deliver assessments, on how assessment is changing in practice."
   },
   {
     title: "What Is the AI Faculty Fellow's Role?",

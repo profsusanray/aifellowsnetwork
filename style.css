@@ -193,7 +193,7 @@ p { margin: 0 0 1.1rem; }
 .reply { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1.2rem; }
 .board-form { display: grid; gap: 1rem; max-width: 620px; }
 .field label { display: block; font-weight: 600; margin-bottom: .35rem; font-size: 1rem; }
-.field input[type="text"], .field input[type="email"], .field input[type="password"], .field textarea, .field select {
+.field input[type="text"], .field input[type="email"], .field input[type="url"], .field input[type="password"], .field textarea, .field select {
   width: 100%; padding: .7rem .9rem; font-size: 1.05rem; border-radius: 8px; border: 2px solid var(--line);
   background: #fff; color: var(--ink); font-family: var(--sans);
 }

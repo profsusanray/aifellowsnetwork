@@ -61,7 +61,24 @@
       <div class="wrap narrow">
         <h2>Suggest a resource</h2>
         <p>Please email me resources you recommend adding to the page, with a line on why.</p>
-        <p><a class="btn btn-primary" data-link="suggestUrl|contactEmail" data-subject="Resource suggestion" data-pending-text="Suggestions open soon" href="#">Suggest a resource</a></p>
+        <form class="board-form" id="suggest-form" novalidate>
+          <div class="field">
+            <label for="suggest-url">Link</label>
+            <input id="suggest-url" name="link" type="url" required placeholder="https://">
+          </div>
+          <div class="field">
+            <label for="suggest-why">What it is, and why it is worth a fellow's time</label>
+            <textarea id="suggest-why" name="why" rows="3"></textarea>
+          </div>
+          <div class="field">
+            <label for="suggest-from">Your name and college (optional)</label>
+            <input id="suggest-from" name="from" type="text">
+          </div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <button class="btn btn-primary" type="submit">Send it along</button>
+          <p class="notice notice-ok" id="suggest-done" hidden>Thank you. This source is being reviewed and will be posted soon.</p>
+          <p class="notice notice-error" id="suggest-fail" hidden>That did not send. Please email the address in the footer instead.</p>
+        </form>
       </div>
     </section>
 

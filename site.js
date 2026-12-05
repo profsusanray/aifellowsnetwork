@@ -65,6 +65,40 @@
     }
   }
 
+  /* ---- suggest a resource ---- */
+  var sForm = document.getElementById("suggest-form");
+  if (sForm) {
+    sForm.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var ok = document.getElementById("suggest-done");
+      var bad = document.getElementById("suggest-fail");
+      ok.hidden = true; bad.hidden = true;
+      if (sForm._honey.value) return;
+      var link = (sForm.link.value || "").trim();
+      if (!link) { sForm.link.focus(); return; }
+      var to = S.contactEmail ? "https://formsubmit.co/ajax/" + encodeURIComponent(S.contactEmail) : "";
+      if (!to) { bad.hidden = false; return; }
+      var btn = sForm.querySelector("button[type=submit]");
+      btn.disabled = true;
+      fetch(to, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          _subject: "Resource suggestion: AI Faculty Fellows Network",
+          _template: "table",
+          link: link,
+          why: (sForm.why.value || "").trim(),
+          from: (sForm.from.value || "").trim()
+        })
+      }).then(function (r) {
+        if (!r.ok) throw new Error("rejected");
+        sForm.reset(); ok.hidden = false;
+      }).catch(function () {
+        bad.hidden = false;
+      }).then(function () { btn.disabled = false; });
+    });
+  }
+
   /* ---- next coffee chat ---- */
   var chatBody = document.getElementById("next-chat-body");
   if (chatBody) {

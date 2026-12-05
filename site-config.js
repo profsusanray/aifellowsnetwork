@@ -40,7 +40,7 @@ window.SITE = {
     date: "Friday, January 29, 2027",   // e.g. "Thursday, February 11, 2027"
     time: "1:30 p.m. Eastern",        // e.g. "12:00 p.m. Eastern"
     topic: "The workload attached to AI Faculty Fellowships, and what the survey says about it.",       // e.g. "What did your college ask you to do first?"
-    description: "Our first call. Come with a question you are tired of carrying by yourself. The link goes out by email before the call."  // one or two sentences
+    description: "Our first call. Come with a question you are tired of carrying by yourself. The link for the call will be emailed."  // one or two sentences
   },
 
   // One line shown in the footer of every page. Edit it here and it changes site-wide.

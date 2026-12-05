@@ -22,8 +22,8 @@ window.SITE = {
   // MailerLite signup form address (see README.md, step 4)
   newsletterAction: "",
 
-  // Zoom registration link for the next coffee chat
-  zoomRegisterUrl: "",
+  // Join link for the next coffee chat (Google Meet or Zoom)
+  zoomRegisterUrl: "https://meet.google.com/ifj-yfka-nqr",
 
   // Where questions and suggestions go
   contactEmail: "susaneveray@gmail.com",
@@ -37,13 +37,18 @@ window.SITE = {
 
   // The next Coffee & Conversation. Leave date empty until one is scheduled.
   nextChat: {
-    date: "First week of February 2027",   // e.g. "Thursday, February 11, 2027"
-    time: "",        // e.g. "12:00 p.m. Eastern"
+    date: "Friday, January 29, 2027",   // e.g. "Thursday, February 11, 2027"
+    time: "1:30 p.m. Eastern",        // e.g. "12:00 p.m. Eastern"
     topic: "",       // e.g. "What did your college ask you to do first?"
-    description: "Our first call. The day and time will depend on when the people who sign up are free."  // one or two sentences
+    description: "Our first call. Come with a question you are tired of carrying by yourself."  // one or two sentences
   },
+
+  // One line shown in the footer of every page. Edit it here and it changes site-wide.
+  credit: "Created and run by Susan Ray, susaneveray@gmail.com. Built with Claude.",
 
   // Past newsletter issues, newest first:
   // { title: "February 2027", date: "Feb 3, 2027", url: "https://..." }
-  issues: []
+  issues: [
+    { title: "Issue 1: What the job actually is", date: "January 2027", url: "issue-01.html" }
+  ]
 };

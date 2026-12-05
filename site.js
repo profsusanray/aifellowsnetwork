@@ -54,6 +54,17 @@
     }
   });
 
+  /* ---- footer credit line ---- */
+  if (S.credit) {
+    var col = document.querySelector(".site-footer .footer-grid > div");
+    if (col) {
+      var cr = document.createElement("p");
+      cr.className = "fine";
+      cr.textContent = S.credit;
+      col.appendChild(cr);
+    }
+  }
+
   /* ---- next coffee chat ---- */
   var chatBody = document.getElementById("next-chat-body");
   if (chatBody) {
@@ -72,7 +83,7 @@
       var a = document.createElement("a");
       a.className = "btn btn-primary";
       if (S.zoomRegisterUrl) {
-        a.textContent = "Register on Zoom";
+        a.textContent = "Join the call";
         a.href = S.zoomRegisterUrl; a.target = "_blank"; a.rel = "noopener";
       } else {
         a.textContent = "Tell me when you are free";

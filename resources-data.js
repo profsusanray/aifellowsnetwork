@@ -69,13 +69,6 @@ window.RESOURCES = [
     description: "A seven-month, online, team-based program that helps campuses respond to AI in courses and curricula. This page covers the 2026-27 cohort."
   },
   {
-    title: "Intentional Teaching",
-    url: "https://upcea.edu/intentional-teaching-podcast/",
-    topic: "Faculty development",
-    source: "Derek Bruff, sponsored by UPCEA",
-    description: "A podcast of interviews with college educators about teaching, with a number of episodes on AI."
-  },
-  {
     title: "The Impact of AI on Work in Higher Education",
     url: "https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education",
     topic: "Research and data",

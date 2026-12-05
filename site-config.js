@@ -22,8 +22,8 @@ window.SITE = {
   // MailerLite signup form address (see README.md, step 4)
   newsletterAction: "",
 
-  // Join link for the next coffee chat (Google Meet or Zoom)
-  zoomRegisterUrl: "https://meet.google.com/ifj-yfka-nqr",
+  // Leave empty on purpose: the join link is sent by email, never published here.
+  zoomRegisterUrl: "",
 
   // Where questions and suggestions go
   contactEmail: "susaneveray@gmail.com",
@@ -40,7 +40,7 @@ window.SITE = {
     date: "Friday, January 29, 2027",   // e.g. "Thursday, February 11, 2027"
     time: "1:30 p.m. Eastern",        // e.g. "12:00 p.m. Eastern"
     topic: "The workload attached to AI Faculty Fellowships, and what the survey says about it.",       // e.g. "What did your college ask you to do first?"
-    description: "Our first call. Come with a question you are tired of carrying by yourself."  // one or two sentences
+    description: "Our first call. Come with a question you are tired of carrying by yourself. The link goes out by email before the call."  // one or two sentences
   },
 
   // One line shown in the footer of every page. Edit it here and it changes site-wide.

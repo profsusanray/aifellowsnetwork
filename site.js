@@ -86,8 +86,8 @@
         a.textContent = "Join the call";
         a.href = S.zoomRegisterUrl; a.target = "_blank"; a.rel = "noopener";
       } else {
-        a.textContent = "Tell me when you are free";
-        a.href = "#join";
+        a.textContent = "Get the link by email";
+        a.href = "newsletter.html";
       }
       chatBody.appendChild(a);
     } else {

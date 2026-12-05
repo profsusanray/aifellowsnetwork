@@ -6,6 +6,7 @@
   --green: #1f4e49;
   --green-deep: #173a36;
   --clay: #b4552d;
+  --clay-light: #d9825b;
   --line: #ddd3c3;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -90,6 +91,7 @@ p { margin: 0 0 1.1rem; }
 .band-green h2 { color: #fff; }
 .band-green a { color: #fff; }
 .band-green .fine { color: #d6dfdb; }
+.band-green .chat-when { color: var(--clay-light); }
 .band-green .btn-primary { background: #fff; color: var(--green-deep); border-color: #fff; }
 .band-green .btn-primary:hover { background: var(--sand); border-color: var(--sand); color: var(--green-deep); }
 

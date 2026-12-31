@@ -7,7 +7,7 @@ service cloud.firestore {
     // The admin is whoever signs in with this verified email address.
     function isAdmin() {
       return signedIn()
-        && request.auth.token.email == 'susaneveray@gmail.com'
+        && request.auth.token.email == 'ADMIN-EMAIL-GOES-HERE'
         && request.auth.token.email_verified == true;
     }
     function memberDoc() {

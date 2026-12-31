@@ -132,11 +132,11 @@
     if (location.hash === hash) route(); else location.hash = hash;
   }
 
-  /* Email the admin when someone asks to join (free FormSubmit service).
+  /* Email the admin when someone asks to join (through the form service in site-config.js).
      Sends name, college and email only. Never the password. */
   function notifyAdmin(name, inst, email) {
     if (demo) return;
-    var url = S.joinNotifyUrl || (S.contactEmail ? "https://formsubmit.co/ajax/" + encodeURIComponent(S.contactEmail) : "");
+    var url = S.joinNotifyUrl || "";
     if (!url) return;
     try {
       fetch(url, {
@@ -689,8 +689,8 @@
   if (!hasFirebase && !demo) {
     root.appendChild(h("div", { class: "card soon" },
       h("h3", null, "The board opens soon"),
-      h("p", null, "The discussion board is being set up. The newsletter is the quickest way to hear when it opens."),
-      h("p", null, h("a", { class: "btn btn-primary", href: "newsletter.html" }, "Subscribe to the newsletter"))
+      h("p", null, "The discussion board is being set up. Until it opens, come to a coffee chat."),
+      h("p", null, h("a", { class: "btn btn-primary", href: "coffee.html" }, "Coffee & Conversation"))
     ));
     return;
   }
